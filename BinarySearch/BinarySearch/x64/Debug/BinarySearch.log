@@ -1,0 +1,5 @@
+﻿  BinarySearch.cpp
+C:\Users\MrRobot\source\repos\BinarySearch\BinarySearch\BinarySearch.cpp(97,8): error C2535: void Stack::Queue::addHead(int): функция-член уже определена или объявлена
+      C:\Users\MrRobot\source\repos\BinarySearch\BinarySearch\BinarySearch.cpp(87,8):
+       см. объявление "Stack::Queue::addHead"
+  

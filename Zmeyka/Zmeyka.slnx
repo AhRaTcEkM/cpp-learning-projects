@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Zmeyka/Zmeyka.vcxproj" Id="5251c6a3-9a00-4f2f-8cbc-435cfd21a4d6" />
+</Solution>
